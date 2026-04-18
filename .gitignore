@@ -1,0 +1,37 @@
+# WordPress
+wp-config.php
+wp-content/uploads/
+
+# Default themes (keep only custom dev themes)
+themes/twenty*/
+
+# Default plugins
+plugins/akismet/
+plugins/hello.php
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+themes/baizy/app/blocks/build/
+**/*.map
+
+# Logs
+*.log
+
+# Env files
+.env
+*.local
+
+# Local MCP config
+mcp-config.json
+mcp-servers.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
