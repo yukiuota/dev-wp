@@ -2,8 +2,8 @@
 wp-config.php
 wp-content/uploads/
 
-# Default themes (keep only custom dev themes)
-themes/twenty*/
+# Exclude all themes
+themes/
 
 # Default plugins
 plugins/akismet/
